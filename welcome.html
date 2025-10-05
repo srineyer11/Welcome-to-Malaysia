@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to Malaysia</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    .hero {
+      background:powderblue; url('https://upload.wikimedia.org/wikipedia/commons/6/6e/Kuala_Lumpur_Skyline_at_night.jpg') no-repeat center center/cover;
+      height: 100vh;
+      color: black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-shadow: 2px 2px 5px black;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    footer {
+      background: #222;
+      color: #ddd;
+      padding: 20px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">🇲🇾 Malaysia</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cuisine">Cuisine</a></li>
+          <li class="nav-item"><a class="nav-link" href="#attractions">Attractions</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero text-center">
+    <h1>Selamat Datang ke Malaysia</h1>
+    <p>Experience the beauty, culture, and flavors of Truly Asia</p>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-5">
+    <div class="container text-center">
+      <div class="card p-4 shadow">
+        <h2>About Malaysia</h2>
+        <p>Malaysia is a Southeast Asian country known for its diverse culture, tropical islands, and delicious food. From the modern skyline of Kuala Lumpur to the beaches of Langkawi, Malaysia offers an unforgettable experience to every traveler.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cuisine -->
+  <section id="cuisine" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Famous Malaysian Cuisine</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card">
+            <img src="https://www.healthygfasian.com/wp-content/uploads/2023/08/GF-Nasi-Lemak.jpg" class="card-img-top" alt="Nasi Lemak">
+            <div class="card-body text-center">
+              <h5 class="card-title">Nasi Lemak</h5>
+              <p class="card-text">Malaysia’s national dish made with fragrant rice cooked in coconut milk, served with sambal and anchovies.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="https://www.elmundoeats.com/wp-content/uploads/2024/09/Char-kway-teow-for-FP-2.jpg" class="card-img-top" alt="Char Kuey Teow">
+            <div class="card-body text-center">
+              <h5 class="card-title">Char Kuey Teow</h5>
+              <p class="card-text">A flavorful stir-fried noodle dish with prawns, eggs, and bean sprouts — a Penang specialty!</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="https://www.unileverfoodsolutions.com.my/dam/global-ufs/mcos/SEA/calcmenu/recipes/MY-recipes/chicken-&-other-poultry-dishes/satay-ayam/main-header.jpg" class="card-img-top" alt="Satay">
+            <div class="card-body text-center">
+              <h5 class="card-title">Satay</h5>
+              <p class="card-text">Grilled skewered meat served with spicy peanut sauce — a favorite Malaysian street food.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Attractions -->
+  <section id="attractions" class="py-5">
+    <div class="container text-center">
+      <h2 class="mb-4">Top Attractions</h2>
+      <div class="row g-4">
+        <div class="col-md-4"><img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/76/d5/e8/die-petronas-towers-sind.jpg?w=1200&h=700&s=1" class="img-fluid rounded" alt="Petronas Towers"><h5>Petronas Twin Towers</h5></div>
+        <div class="col-md-4"><img src="https://media1.thrillophilia.com/filestore/7ywt0648w7u3dsfmu6wuyfhi9bd1_1582205184_Langkawi_Sky_Bridge.jpg" class="img-fluid rounded" alt="Langkawi Sky Bridge"><h5>Langkawi Sky Bridge</h5></div>
+        <div class="col-md-4"><img src="https://walkovertheworld.com/wp-content/uploads/2023/01/13-Batu-Caves_1765_v2_withpeople-1.jpg" class="img-fluid rounded" alt="Batu Caves"><h5>Batu Caves</h5></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="py-5 bg-light gallery">
+    <div class="container text-center">
+      <h2 class="mb-4">Photo Gallery</h2>
+      <div class="row g-3">
+        <div class="col-6 col-md-3"><img src="https://bizandleisure.com/wp-content/uploads/2019/11/Melaka-River-Cruise-13.jpg" alt=""></div>
+        <div class="col-6 col-md-3"><img src="https://www.mutiaratamannegara.com/wp-content/uploads/2021/11/Fishing-Package-Taman-Negara-768x320.jpg" alt=""></div>
+        <div class="col-6 col-md-3"><img src="https://www.amazingborneo.com/uploads/images/packages/293/medium/1.jpg" alt=""></div>
+        <div class="col-6 col-md-3"><img src="https://image-tc.galaxy.tf/wijpeg-c92j35cf0m6i9x8k4svsip2vv/penang-armenian-street-art-mural.jpg" alt=""></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <div class="container">
+      <p>© 2025 Welcome to Malaysia | Follow us:
+        <i class="bi bi-facebook mx-1"></i>
+        <i class="bi bi-instagram mx-1"></i>
+        <i class="bi bi-twitter-x mx-1"></i>
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
